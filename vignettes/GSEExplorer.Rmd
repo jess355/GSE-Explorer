@@ -1,0 +1,18 @@
+---
+title: "GSEExplorer"
+output: rmarkdown::html_vignette
+vignette: >
+  %\VignetteIndexEntry{GSEExplorer}
+  %\VignetteEngine{knitr::rmarkdown}
+  %\VignetteEncoding{UTF-8}
+---
+
+knitr::opts_chunk$set(
+  collapse = TRUE,
+  comment = "#>"
+)
+```
+
+```{r setup}
+library(GSEExplorer)
+```

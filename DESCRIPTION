@@ -1,0 +1,27 @@
+Package: GSEExplorer
+Title: Gene Set Expression Explorer with Differential Analysis
+Version: 0.0.0.9000
+Authors@R: 
+    person("Jessica", "Student", , "jj13@example.com", role = c("aut", "cre"))
+Description: A Shiny application for exploring gene expression datasets from GEO
+    (Gene Expression Omnibus). Provides interactive visualization and differential
+    expression analysis using LIMMA, with exportable results.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.3
+Suggests: 
+    knitr,
+    rmarkdown,
+    testthat (>= 3.0.0)
+Config/testthat/edition: 3
+VignetteBuilder: knitr
+Imports: 
+    Biobase,
+    DT,
+    GEOquery,
+    limma,
+    openxlsx,
+    pheatmap,
+    shiny
+Additional_repositories: https://bioconductor.org/packages/release/bioc
